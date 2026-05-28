@@ -1,0 +1,44 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio 15
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MerryYellow.CodeAssist.Editor", "MerryYellow.CodeAssist.Editor.csproj", "{91012C54-5AAB-8A45-E64E-9C8D6FC9452B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp", "Assembly-CSharp.csproj", "{80CE4C28-835F-FBB8-C68B-DEB75A1B3AC2}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Assembly-CSharp-Editor", "Assembly-CSharp-Editor.csproj", "{212DFFBB-A78D-F704-F207-FB47E7CE53B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sc.terrain.painter.editor", "sc.terrain.painter.editor.csproj", "{C6BD155A-58F5-AF12-08C9-F146A5740259}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sc.terrain.painter.runtime", "sc.terrain.painter.runtime.csproj", "{050035DE-1525-A087-A5AA-54327B3E8953}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{91012C54-5AAB-8A45-E64E-9C8D6FC9452B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{91012C54-5AAB-8A45-E64E-9C8D6FC9452B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{91012C54-5AAB-8A45-E64E-9C8D6FC9452B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{91012C54-5AAB-8A45-E64E-9C8D6FC9452B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{80CE4C28-835F-FBB8-C68B-DEB75A1B3AC2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{80CE4C28-835F-FBB8-C68B-DEB75A1B3AC2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{80CE4C28-835F-FBB8-C68B-DEB75A1B3AC2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{80CE4C28-835F-FBB8-C68B-DEB75A1B3AC2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{212DFFBB-A78D-F704-F207-FB47E7CE53B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{212DFFBB-A78D-F704-F207-FB47E7CE53B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{212DFFBB-A78D-F704-F207-FB47E7CE53B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{212DFFBB-A78D-F704-F207-FB47E7CE53B8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C6BD155A-58F5-AF12-08C9-F146A5740259}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C6BD155A-58F5-AF12-08C9-F146A5740259}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C6BD155A-58F5-AF12-08C9-F146A5740259}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C6BD155A-58F5-AF12-08C9-F146A5740259}.Release|Any CPU.Build.0 = Release|Any CPU
+		{050035DE-1525-A087-A5AA-54327B3E8953}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{050035DE-1525-A087-A5AA-54327B3E8953}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{050035DE-1525-A087-A5AA-54327B3E8953}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{050035DE-1525-A087-A5AA-54327B3E8953}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
